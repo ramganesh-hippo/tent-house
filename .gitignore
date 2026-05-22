@@ -1,0 +1,35 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.lock
+
+# Android
+android/local.properties
+android/.gradle/
+android/app/google-services.json
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/flutter_export_environment.sh
+
+# macOS
+macos/Pods/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Firebase service-account credentials — NEVER commit these
+tenthousepro-34483-firebase-adminsdk-*.json
+
+# Cloud Functions dependencies
+functions/node_modules/
+
+# Environment / secrets
+*.env
+secrets/
